@@ -1,0 +1,81 @@
+body{
+    background-color: bisque;
+    color: black;
+}
+
+h1{
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    text-shadow: 4px 4px 3px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu ul{
+    list-style-type: none;
+    margin: 0px 60px 20px 60px;
+    padding: 0;
+    display: flex;
+    background-color: rgb(242, 239, 239);
+    justify-content: center;
+}
+
+.menu li{
+    color: white;
+    display: block;
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+    transition: blackground-color 0.3s ease;
+    font-size: 20px;
+}
+
+.menu a:hover{
+    background-color: white;
+    color: black;
+}
+
+.menu.seleccionado{
+    background-color: white;
+    color: black;
+}
+
+.imagen1{
+    width: 50%;
+}
+
+.imagen2{
+    width: 100%;
+}
+
+.imagen3{
+    width: 70%;
+}
+
+.imagen4{
+    width: 100%;
+}
+
+.imagen5{
+    width: 70%;
+}
+
+.imagen6{
+    width: 70%;
+}
+
+.imagen7{
+    width: 70%;
+}
+
+.texto{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+}
